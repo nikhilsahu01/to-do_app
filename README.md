@@ -1,16 +1,23 @@
-# to_do_app
+# Flutter Todo App 📝
 
-A new Flutter project.
+This is a simple Todo application built using Flutter.
 
-## Getting Started
+## Features
+- Add new tasks
+- Delete tasks
+- Simple and clean UI
+- Local database support
 
-This project is a starting point for a Flutter application.
+## Screenshots
 
-A few resources to get you started if this is your first Flutter project:
+![Select Checkbox Screen](screenshots/screen1.jpeg)
+![Add Task Screen](screenshots/screen2.jpeg)
+![Splash Screen](screenshots/screen3.jpeg)
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Tech Stack
+- Flutter
+- Dart
+- SQLite (Local Database)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Author
+Nikhil Sahu
